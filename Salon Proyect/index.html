@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon de Belleza | Estilo & Elegancia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="assets/img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <a href="#inicio" class="logo">
+        <img src="assets/img/logo.png" alt="Logo del salon">
+    </a>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+
+            <li>
+                <a href="#" id="btn-reserva-nav" class="cart-btn-nav">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Reservas</span>
+                    (<span id="contador-carrito">0</span>)
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="inicio">
+        <video autoplay muted loop>
+                <source src="assets/video/Beauty_salon_services_commercial_202608120837.mp4" type="video/mp4">
+                </video>
+        <div class="hero-content">
+             <p class="hero-subtitle">BELLEZA . ESTILO . ELEGANCIA</p>
+            <h1>Realza tu <span>Belleza</span> Natural</h1>
+            <p class="hero-description">
+                Un espacio exclusivo dedicado al cuidado de tu piel,
+                pestañas, uñas y bienestar personal.
+            </p>
+            <div class="hero-buttons">
+                <a href="#servicios" class="btn-gold">Ver Servicios</a>
+                <a href="#contacto" class="btn-outline">Contactarnos</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <p class="section-subtitle">LO QUE OFRECEMOS</p>
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <p class="section-description">
+            Cuidamos cada detalle para que puedas disfrutar
+            de una experiencia unica de belleza y relajacion.
+        </p>
+        <div class="services-grid">
+            <article class="service-card">
+                <div class="image-container">
+                    <img src="assets/img/productos limpieza.jpeg" alt="Limpieza facial">
+                    <span class="service-number">01</span>
+                </div>
+                <div class="service-content">
+                    <i class="fa-solid fa-spa service-icon"></i>
+                    <h3>Limpieza Facial</h3>
+                    <p>
+                        Limpieza profunda y tratamientos especializados
+                        para mantener tu piel fresca, saludable y radiante.
+                    </p>
+                    <span class="price">Desde L. 450</span>
+                    <button class="btn btn-small" onclick="agregarAlCarrito(1, 'Limpieza Facial', 450)">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Reservar
+                    </button>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <div class="image-container">
+                    <img src="assets/img/pestañas1.jpeg" alt="Extensiones de pestanas">
+                    <span class="service-number">02</span>
+                </div>
+                <div class="service-content">
+                    <i class="fa-solid fa-eye service-icon"></i>
+                    <h3>Extensiones de Pestanas</h3>
+                    <p>
+                        Disenos personalizados para resaltar tu mirada
+                        y conseguir un acabado elegante y natural.
+                    </p>
+                    <span class="price">Desde L. 600</span>
+                    <button class="btn btn-small" onclick="agregarAlCarrito(2, 'Extensiones de Pestanas', 600)">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Reservar
+                    </button>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <div class="image-container">
+                    <img src="assets/img/uñas1.jpeg" alt="Manicuria y Nail Art">
+                    <span class="service-number">03</span>
+                </div>
+                <div class="service-content">
+                    <i class="fa-solid fa-hand-sparkles service-icon"></i>
+                    <h3>Manicuria & Nail Art</h3>
+                    <p>
+                        Esmaltado, disenos personalizados y cuidado
+                        completo para lucir unas manos increibles.
+                    </p>
+                    <span class="price">Desde L. 350</span>
+                    <button class="btn btn-small" onclick="agregarAlCarrito(3, 'Manicuria & Nail Art', 350)">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Reservar
+                    </button>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <div class="image-container">
+                    <img src="assets/img/mascara1.jpeg" alt="Cuidado de pestanas">
+                    <span class="service-number">04</span>
+                </div>
+                <div class="service-content">
+                    <i class="fa-solid fa-heart service-icon"></i>
+                    <h3>Cuidado de Pestanas</h3>
+                    <p>
+                        Tratamientos para cuidar, fortalecer y mantener
+                        tus pestanas hermosas y saludables.
+                    </p>
+                    <span class="price">Desde L. 300</span>
+                    <button class="btn btn-small" onclick="agregarAlCarrito(4, 'Cuidado de Pestanas', 300)">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Reservar
+                    </button>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <div class="image-container">
+                    <img src="assets/img/peol1.jpeg" alt="Peeling facial">
+                    <span class="service-number">05</span>
+                </div>
+                <div class="service-content">
+                    <i class="fa-solid fa-leaf service-icon"></i>
+                    <h3>Peeling Facial</h3>
+                    <p>
+                        Tratamiento especializado para renovar la piel
+                        y conseguir una apariencia mas suave y luminosa.
+                    </p>
+                    <span class="price">Desde L. 800</span>
+                    <button class="btn btn-small" onclick="agregarAlCarrito(5, 'Peeling Facial', 800)">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Reservar
+                    </button>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <div class="image-container">
+                    <img src="assets/img/uñas2.jpeg" alt="Diseno de unas">
+                    <span class="service-number">06</span>
+                </div>
+                <div class="service-content">
+                    <i class="fa-solid fa-star service-icon"></i>
+                    <h3>Diseno de Unas</h3>
+                    <p>
+                        Disenos modernos y personalizados para darle
+                        un toque unico a tu estilo.
+                    </p>
+                    <span class="price">Desde L. 450</span>
+                    <button class="btn btn-small" onclick="agregarAlCarrito(6, 'Diseno de Unas', 450)">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        Reservar
+                    </button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="about" id="nosotros">
+        <div class="about-image">
+            <img src="assets/img/peol2.jpeg" alt="Tratamiento de belleza">
+        </div>
+        <div class="about-content">
+            <p class="section-subtitle">CONOCENOS</p>
+            <h2>
+                Belleza que comienza
+                <span>contigo</span>
+            </h2>
+            <p>
+                En nuestro salon creemos que cada persona merece
+                sentirse segura, hermosa y especial.
+            </p>
+            <p>
+                Trabajamos con dedicacion y atencion al detalle
+                para ofrecer servicios de belleza que resalten
+                tu estilo natural.
+            </p>
+            <div class="about-items">
+                <div>
+                    <i class="fa-solid fa-gem"></i>
+                    <span>Calidad</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Atencion personalizada</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>Elegancia</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contacto">
+        <p class="section-subtitle">RESERVA TU CITA</p>
+        <h2 class="section-title">Estamos para ti</h2>
+        <p>
+            ¿Lista para consentirte? Contactanos y agenda
+            tu proxima cita de belleza.
+        </p>
+        <div class="contact-info">
+            <div>
+                <i class="fa-solid fa-phone"></i>
+                <span>+504 6767-6767</span>
+            </div>
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Honduras</span>
+            </div>
+            <div>
+                <i class="fa-solid fa-clock"></i>
+                <span>Lun - Sab: 9:00 AM - 6:00 PM</span>
+            </div>
+        </div>
+        <a href="tel:+50467676767" class="btn-gold">
+            <i class="fa-solid fa-phone"></i>
+            Llamarnos
+        </a>
+    </section>
+</main>
+
+<div id="modal-carrito" class="modal-overlay oculto">
+    <div class="modal-box reserva-modal">
+        <button class="modal-x" onclick="cerrarCarrito()" aria-label="Cerrar">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="reserva-header">
+            <div class="reserva-icon">
+                <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <h2>Reserva tu cita</h2>
+            <p>Completa tus datos para agendar tu cita.</p>
+        </div>
+        <div id="lista-carrito" class="lista-reservas"></div>
+        <div class="cart-total-text">
+            <span>Total</span>
+            <strong>
+                L. <span id="total-carrito">0.00</span>
+            </strong>
+        </div>
+        <form id="form-reserva">
+            <h3>
+                <i class="fa-solid fa-user"></i>
+                Datos de la cita
+            </h3>
+            <div class="input-group">
+                <label for="nombre-reserva">Nombre completo</label>
+                <input type="text" id="nombre-reserva" class="modal-input" placeholder="Ej. Maria Lopez" required>
+            </div>
+            <div class="input-group">
+                <label for="telefono-reserva">Numero de telefono</label>
+                <input type="tel" id="telefono-reserva" class="modal-input" placeholder="Ej. 6767-6767" required>
+            </div>
+            <div class="input-group">
+                <label for="hora-reserva">Hora de la cita</label>
+                <input type="time" id="hora-reserva" class="modal-input" min="09:00" max="18:00" required>
+            </div>
+            <div class="input-group">
+                <label for="cuenta-reserva">Numero de cuenta</label>
+                <input type="text" id="cuenta-reserva" class="modal-input" placeholder="Numero de cuenta (simulado)" required>
+            </div>
+            <button type="submit" class="btn-modal-pay">
+                <i class="fa-solid fa-calendar-check"></i>
+                Confirmar reserva
+            </button>
+        </form>
+        <button onclick="cerrarCarrito()" class="btn-modal-close">
+            Cancelar
+        </button>
+    </div>
+</div>
+
+<div id="modal-alerta" class="modal-overlay oculto">
+    <div class="modal-box alert-box-content">
+        <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+        <h3>¡Reserva registrada!</h3>
+        <p>
+            Tu solicitud de reserva ha sido registrada correctamente.
+            Esta es una demostracion del sistema.
+        </p>
+        <button onclick="cerrarAlerta()" class="btn-modal-close">
+            Entendido
+        </button>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-logo">
+        <img src="assets/img/logo.png" alt="Logo">
+    </div>
+    <p>
+        (c) 2026 Salon de Belleza.</p>
+    <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/salon.ssm?igsh=NGgxdnY1N3Vybzdq" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
